@@ -1,0 +1,6 @@
+target/
+allure-results/
+.settings/
+.classpath
+.project
+*.log

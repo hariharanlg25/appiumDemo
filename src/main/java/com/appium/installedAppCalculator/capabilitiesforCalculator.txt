@@ -1,0 +1,10 @@
+{
+  "platformName": "Android",
+  "appium:automationName": "UiAutomator2",
+  "appium:deviceName": "emulator-5556",
+  "appium:udid": "emulator-5556",
+  "appium:appPackage": "com.vagujhelyigergely.calculatorm3",
+  "appium:appActivity": "com.vagujhelyigergely.calculatorm3.MainActivity",
+  "appium:appWaitActivity": "*",
+  "appium:noReset": true
+}

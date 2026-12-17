@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-12-17T21:29:38 IST" name="Dialer Automation Suite" finished-at="2026-12-17T21:29:55 IST" duration-ms="17300">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@2bef51f2]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2026-12-17T21:29:38 IST" name="Google Dialer Test" finished-at="2026-12-17T21:29:55 IST" duration-ms="17300">
+      <class name="runners.TestRunner">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:runners.TestRunner@2bef51f2]" started-at="2026-12-17T21:29:38 IST" name="setUpClass" finished-at="2026-12-17T21:29:38 IST" duration-ms="451" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@17690e14]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:runners.TestRunner@2bef51f2]" started-at="2026-12-17T21:29:39 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2026-12-17T21:29:55 IST" duration-ms="16760" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Open Notepad and enter a multi-line paragraph"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["Notepad Paragraph Entry"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:runners.TestRunner@2bef51f2]" started-at="2026-12-17T21:29:55 IST" name="tearDownClass" finished-at="2026-12-17T21:29:55 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- runners.TestRunner -->
+    </test> <!-- Google Dialer Test -->
+  </suite> <!-- Dialer Automation Suite -->
+</testng-results>
